@@ -1,0 +1,8 @@
+.Box{
+   display: flex;
+   justify-content: center;
+   /* background-color: red; */
+   /* padding: 20px; */
+   /* font-weight: bold; */
+   color: rgb(255, 163, 163);
+}
